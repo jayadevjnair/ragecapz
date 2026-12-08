@@ -6,9 +6,9 @@ const programs = [
   {
     id: 'idea-lab',
     title: '01 — IDEA LAB',
-    desc: 'A dedicated environment where students can experiment with electronics, microcontrollers, sensors, robotics, IoT and innovative ideas.',
+    desc: 'A dedicated Robotics, AI and 3D Printing Lab where students build with electronics, microcontrollers, sensors, IoT, and rapid 3D prototyping.',
     icon: Lightbulb,
-    tags: ['Arduino', 'ESP32', 'Sensors', 'Robotics', 'IoT'],
+    tags: ['Robotics', 'AI', '3D Printing', 'ESP32', 'IoT'],
     link: '/idea-lab',
     linkText: 'Explore Idea Lab',
     highlight: true

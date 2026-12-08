@@ -4,7 +4,7 @@ const useSEO = ({
   title,
   description,
   path = '',
-  image = 'https://ragecapz.com/logos/ragecapz-logo.png', // Assuming a logo exists; fallback
+  image = 'https://ragecapz.com/ChatGPT%20Image%20Sep%205,%202026,%2012_53_59%20AM.png',
 }) => {
   useEffect(() => {
     // 1. Update Title

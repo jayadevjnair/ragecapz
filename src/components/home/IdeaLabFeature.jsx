@@ -1,19 +1,19 @@
 import { motion } from 'framer-motion';
-import { Wifi, Cpu, Activity, Layout, ArrowRight } from 'lucide-react';
+import { Cpu, Activity, Layout, ArrowRight, Printer } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const components = [
   {
-    name: 'ESP32',
+    name: 'ESP32 & AI IoT',
     icon: Cpu,
-    features: ['Wi-Fi ✓', 'Bluetooth ✓', 'GPIO ✓', 'IoT ✓'],
+    features: ['Wi-Fi ✓', 'Bluetooth ✓', 'GPIO ✓', 'Edge AI ✓'],
     color: 'text-primary',
     bg: 'bg-primary/10'
   },
   {
-    name: 'Ultrasonic Sensor',
+    name: 'Ultrasonic & Robotics',
     icon: Activity,
-    features: ['Distance measurement', 'Robotics', 'Obstacle detection'],
+    features: ['Distance measurement', 'Autonomous bots', 'Obstacle detection'],
     color: 'text-accent',
     bg: 'bg-accent/10'
   },
@@ -23,6 +23,13 @@ const components = [
     features: ['Visual output', 'Sensor monitoring', 'Embedded projects'],
     color: 'text-purple-400',
     bg: 'bg-purple-400/10'
+  },
+  {
+    name: '3D Printing Lab',
+    icon: Printer,
+    features: ['Anycubic Kobra S1', 'Custom robot chassis', 'Sensor enclosures', 'CAD prototyping'],
+    color: 'text-emerald-400',
+    bg: 'bg-emerald-400/10'
   }
 ];
 
@@ -39,6 +46,9 @@ export default function IdeaLabFeature() {
             viewport={{ once: true }}
             className="max-w-2xl"
           >
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6">
+              Robotics, AI and 3D Printing Lab
+            </div>
             <h2 className="text-4xl md:text-5xl font-display font-bold mb-6">
               WELCOME TO THE <br/>
               <span className="text-gradient">IDEA LAB.</span>
@@ -46,9 +56,28 @@ export default function IdeaLabFeature() {
             <p className="text-xl text-gray-300 italic mb-8 border-l-4 border-primary pl-4 py-1">
               "Don't just ask 'How does it work?' Ask 'What can I build with it?'"
             </p>
-            <p className="text-gray-400 mb-10 leading-relaxed">
-              Step into a futuristic electronics laboratory environment. We provide access to Arduinos, ESP32s, advanced sensors, robotics kits, and IoT modules to turn your imagination into working prototypes.
+            <p className="text-gray-400 mb-6 leading-relaxed">
+              Step into our Robotics, AI and 3D Printing Lab. We provide Arduinos, ESP32s, advanced sensors, robotics kits, AI modules, and high-speed 3D printers so students can design and fabricate custom robot chassis, sensor enclosures, and working prototypes.
             </p>
+            <div className="glass-card p-3 border-white/10 mb-8 overflow-hidden">
+              <div className="grid grid-cols-2 gap-3">
+                <img
+                  loading="lazy"
+                  src="/idealab/3d-printer-kobra-s1.jpg"
+                  alt="Anycubic Kobra S1 3D printer in the RAGECAPZ Idea Lab"
+                  className="w-full h-40 object-cover rounded-xl"
+                />
+                <img
+                  loading="lazy"
+                  src="/idealab/3d-printer-printing.jpg"
+                  alt="3D printing custom sensor enclosures and brackets"
+                  className="w-full h-40 object-cover rounded-xl"
+                />
+              </div>
+              <p className="text-xs text-gray-400 mt-2.5 px-1">
+                In-lab 3D printing equipment (Anycubic Kobra S1 &amp; ACE) — students design and print custom enclosures, mounts, and robot parts.
+              </p>
+            </div>
             <Link to="/idea-lab" className="btn-primary group">
               Explore the Idea Lab
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
