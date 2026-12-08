@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ChevronRight, Cpu, Code, Activity, Zap } from 'lucide-react';
+import { ChevronRight, Cpu, Code, Activity, Zap, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function Hero() {
@@ -38,15 +38,21 @@ export default function Hero() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.3, duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface border border-white/10 mb-6"
+              className="flex flex-wrap items-center gap-3 mb-6"
             >
-              <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-              <span className="text-sm font-medium text-gray-300">Learn. Build. Innovate.</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface border border-white/10">
+                <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+                <span className="text-sm font-medium text-gray-300">Learn. Build. Innovate.</span>
+              </div>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface border border-white/10">
+                <ShieldCheck className="w-4 h-4 text-white" />
+                <span className="text-sm font-medium text-white">ISO 9001 Certified</span>
+              </div>
             </motion.div>
             
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-bold leading-tight mb-6">
               WHERE IDEAS BECOME <br/>
-              <span className="text-gradient">ELECTRONIC REALITY.</span>
+              <span className="text-gradient">ELECTRONICS REALITY.</span>
             </h1>
             
             <p className="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed max-w-xl">

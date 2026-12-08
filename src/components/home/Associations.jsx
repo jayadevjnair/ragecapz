@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
 
 const logos = [
-  '/logos/53402-removebg-preview-150x150.png',
-  '/logos/53403-removebg-preview-300x300.png',
-  '/logos/New-Project-2-150x150.png',
-  '/logos/New-Project-8.png',
-  '/logos/WhatsApp_Image_2026-03-06_at_10.08.16_AM-removebg-preview-300x253.png',
-  '/logos/WhatsApp_Image_2026-03-06_at_10.08.16_AM__2_-removebg-preview-150x150.png',
-  '/logos/irobo-logo.jpg-300x267.jpeg'
+  { src: '/logos/53402-removebg-preview-150x150.png', whiteBg: true },
+  { src: '/logos/53403-removebg-preview-300x300.png', whiteBg: true },
+  { src: '/logos/New-Project-2-150x150.png' },
+  { src: '/logos/New-Project-8.png' },
+  { src: '/logos/WhatsApp_Image_2026-12-08_at_11.35.28_AM.jpeg' },
+  { src: '/logos/WhatsApp_Image_2026-12-08_at_11.35.26_AM.jpeg' },
+  { src: '/logos/irobo-logo.jpg-300x267.jpeg' }
 ];
 
 export default function Associations() {
@@ -19,7 +19,7 @@ export default function Associations() {
             Our Associations & Certifications
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            We are proud to be associated with leading tech companies and certification bodies.
+            RAGECAPZ is an ISO 9001 Certified company, proud to be associated with leading tech organizations and certification bodies.
           </p>
         </div>
         
@@ -34,9 +34,9 @@ export default function Associations() {
               className="w-32 h-32 md:w-40 md:h-40 bg-white/5 rounded-2xl flex items-center justify-center p-4 hover:bg-white/10 transition-colors"
             >
               <img loading="lazy" 
-                src={logo} 
+                src={logo.src} 
                 alt={`Association Logo ${index + 1}`} 
-                className="max-w-full max-h-full object-contain transition-transform duration-300 hover:scale-110"
+                className={`max-w-full max-h-full object-contain transition-transform duration-300 hover:scale-110 ${logo.whiteBg ? 'bg-white' : ''}`}
               />
             </motion.div>
           ))}

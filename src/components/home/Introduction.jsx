@@ -46,7 +46,7 @@ export default function Introduction() {
             transition={{ delay: 0.1 }}
             className="text-lg text-gray-400"
           >
-            RAGECAPZ is an electronics education and innovation platform where students learn by experimenting, building and solving real-world problems.
+            RAGECAPZ is an ISO 9001 certified electronics education and innovation platform where students learn by experimenting, building and solving real-world problems.
           </motion.p>
         </div>
 
