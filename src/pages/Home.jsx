@@ -7,6 +7,7 @@ import Projects from '../components/home/Projects';
 import WhyChooseUs from '../components/home/WhyChooseUs';
 import SchoolPartnership from '../components/home/SchoolPartnership';
 import Associations from '../components/home/Associations';
+import RcArenaPopup from '../components/home/RcArenaPopup';
 import useSEO from '../hooks/useSEO';
 
 export default function Home() {
@@ -27,6 +28,7 @@ export default function Home() {
       <WhyChooseUs />
       <Associations />
       <SchoolPartnership />
+      <RcArenaPopup />
     </div>
   );
 }
